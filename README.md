@@ -1,3 +1,19 @@
+> **This project has moved.** Since 7 December 2026 it lives at
+> **https://github.com/getpaire/paire-meta-feed**, and the feeds are published at:
+>
+> - Meta: https://getpaire.github.io/paire-meta-feed/feed.xml
+> - Google: https://getpaire.github.io/paire-meta-feed/feed_google.xml
+>
+> Meta Commerce Manager and all three Google Merchant Center supplemental
+> sources were pointed at those addresses on 7 December 2026.
+>
+> This copy is archived (read-only) and its schedule is switched off, so the
+> files at the old `ny1k.github.io` addresses no longer update. It is kept as a
+> rollback until at least 6 January 2027. To roll back: unarchive it
+> (Settings → General → Danger Zone → Unarchive), switch the workflow back on
+> (Actions → Build & publish feed → Enable workflow), run it once, and point
+> Meta and Google back at the `ny1k.github.io` addresses.
+
 # Paire Meta feed
 
 This repository replaces the paid **Flexify** Shopify app. Every hour it reads
